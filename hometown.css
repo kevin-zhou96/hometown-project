@@ -1,0 +1,99 @@
+body {
+  font-family:
+    'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+    'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+.header {
+  color: #ffffff;
+  background-image: url('./images/los-angeles.jpg');
+  background-size: cover;
+  padding: 200px 50px;
+  margin: 0;
+}
+
+.header-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.header-title,
+.header-intro {
+  background-color: #415a77;
+  padding: 8px 16px;
+  border-radius: 6px;
+}
+
+.mid-section {
+  color: #0d1b2a;
+  background-color: #ade8f4;
+  padding: 50px 0;
+}
+
+.three-activities {
+  margin-top: 0;
+  margin-bottom: 40px;
+}
+
+.big-box {
+  display: flex;
+  justify-content: space-around;
+}
+
+.small-box {
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.attraction-img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+
+#hollywood {
+  background-image: url(./images/hollywood.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+#santa-monica {
+  background-image: url(./images/santa-monica-pier.jpg);
+  background-size: cover;
+  background-position: right;
+}
+
+#disneyland {
+  background-image: url(./images/disneyland.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.card-section {
+  background-color: #ffffff;
+  padding: 100px 20px;
+}
+
+.card {
+  color: #250902;
+  background-color: #ecf39e;
+  border-bottom: 20px solid #31572c;
+  width: 600px;
+  margin: 0 auto;
+  padding: 40px 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.card-pic {
+  width: 200px;
+}
+
+.card-text {
+  width: 200px;
+}
